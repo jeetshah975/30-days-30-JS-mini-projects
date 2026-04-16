@@ -1,0 +1,112 @@
+body{
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+    margin:0;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Form */
+.weatherForm{
+    margin-bottom: 20px;
+}
+
+/* Input */
+.cityInput{
+    padding:12px;
+    font-size:18px;
+    border:2px solid #ccc;
+    border-radius:12px;
+    outline:none;
+    width:250px;
+    transition:0.3s;
+}
+
+.cityInput:focus{
+    border-color:#74ebd5;
+    box-shadow:0 0 8px rgba(116,235,213,0.5);
+}
+
+/* Button */
+button[type="submit"]{
+    padding:12px 20px;
+    font-size:16px;
+    font-weight:bold;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    color:white;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button[type="submit"]:hover{
+    transform:scale(1.05);
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Card */
+.card{
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    padding:30px 40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    min-width:300px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    backdrop-filter: blur(10px);
+    transition:0.5s;
+   
+}
+ .card:hover{
+    transform:translateY(-5px);
+}
+/* Title */
+h1{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+/* Text */
+p{
+    font-size:16px;
+    margin:5px 0;
+}
+
+/* Main data */
+.cityDisplay,
+.tempDisplay{
+    font-size:32px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+/* Extra info */
+.humidityDisplay{
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+/* Description */
+.descDisplay{
+    font-style:italic;
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* Emoji */
+.weatherEmoji{
+    font-size:70px;
+    margin:10px 0;
+}
+
+/* Error */
+.errorDisplay{
+    font-size:20px;
+    font-weight:bold;
+    color:red;
+}
